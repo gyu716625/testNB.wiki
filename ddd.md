@@ -1,0 +1,1 @@
+![](file:///Users/nrecode/Downloads/spaces_-MCKCzp2Y-meurhAUBKp_pdf_369546302.pdf)
